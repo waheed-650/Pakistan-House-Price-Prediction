@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+PySide6
+jupyter
+pyinstaller
